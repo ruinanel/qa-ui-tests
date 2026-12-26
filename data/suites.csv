@@ -1,10 +1,10 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","90","test_empty_username_shows_error[chromium]","tests","2026-12-25","passed","2026-12-25","","test_your_turn","",""
-"","103","test_inventory_shows_six_products[chromium]","tests","2026-12-25","failed","2026-12-25","","test_your_turn","",""
+"","106","test_inventory_shows_six_products[chromium]","tests","2026-12-26","failed","2026-12-26","","test_your_turn","",""
+"","127","test_locked_out_user_shows_error[chromium]","tests","2026-12-26","passed","2026-12-26","","test_your_turn","",""
+"","117","test_empty_username_shows_error[chromium]","tests","2026-12-26","passed","2026-12-26","","test_your_turn","",""
 "С сохранённой сессией открытие страницы товаров НЕ выкидывает на логин.
     Открой INVENTORY_URL и проверь, что текущий адрес страницы содержит 'inventory'.
-    ","133","test_inventory_url_when_authenticated[chromium]","tests","2026-12-25","passed","2026-12-25","","test_inventory","",""
-"","111","test_locked_out_user_shows_error[chromium]","tests","2026-12-25","passed","2026-12-25","","test_your_turn","",""
-"","119","test_invalid_password_shows_error[chromium]","tests","2026-12-25","passed","2026-12-25","","test_login","",""
-"","142","test_inventory_available_with_saved_session[chromium]","tests","2026-12-25","passed","2026-12-25","","test_inventory","",""
-"","98","test_successful_login[chromium]","tests","2026-12-25","failed","2026-12-25","","test_login","",""
+    ","153","test_inventory_url_when_authenticated[chromium]","tests","2026-12-26","passed","2026-12-26","","test_inventory","",""
+"","123","test_invalid_password_shows_error[chromium]","tests","2026-12-26","passed","2026-12-26","","test_login","",""
+"","172","test_inventory_available_with_saved_session[chromium]","tests","2026-12-26","passed","2026-12-26","","test_inventory","",""
+"","166","test_successful_login[chromium]","tests","2026-12-26","passed","2026-12-26","","test_login","",""
