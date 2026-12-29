@@ -1,10 +1,10 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","87","test_inventory_shows_six_products[chromium]","tests","2026-12-28","failed","2026-12-28","","test_your_turn","",""
-"","85","test_empty_username_shows_error[chromium]","tests","2026-12-28","passed","2026-12-28","","test_your_turn","",""
+"","112","test_empty_username_shows_error[chromium]","tests","2026-12-29","passed","2026-12-29","","test_your_turn","",""
 "С сохранённой сессией открытие страницы товаров НЕ выкидывает на логин.
     Открой INVENTORY_URL и проверь, что текущий адрес страницы содержит 'inventory'.
-    ","154","test_inventory_url_when_authenticated[chromium]","tests","2026-12-28","passed","2026-12-28","","test_inventory","",""
-"","102","test_invalid_password_shows_error[chromium]","tests","2026-12-28","passed","2026-12-28","","test_login","",""
-"","150","test_successful_login[chromium]","tests","2026-12-28","passed","2026-12-28","","test_login","",""
-"","159","test_inventory_available_with_saved_session[chromium]","tests","2026-12-28","passed","2026-12-28","","test_inventory","",""
-"","105","test_locked_out_user_shows_error[chromium]","tests","2026-12-28","passed","2026-12-28","","test_your_turn","",""
+    ","184","test_inventory_url_when_authenticated[chromium]","tests","2026-12-29","passed","2026-12-29","","test_inventory","",""
+"","242","test_inventory_available_with_saved_session[chromium]","tests","2026-12-29","passed","2026-12-29","","test_inventory","",""
+"","111","test_inventory_shows_six_products[chromium]","tests","2026-12-29","failed","2026-12-29","","test_your_turn","",""
+"","137","test_successful_login[chromium]","tests","2026-12-29","passed","2026-12-29","","test_login","",""
+"","115","test_locked_out_user_shows_error[chromium]","tests","2026-12-29","passed","2026-12-29","","test_your_turn","",""
+"","87","test_invalid_password_shows_error[chromium]","tests","2026-12-29","passed","2026-12-29","","test_login","",""
